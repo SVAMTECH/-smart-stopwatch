@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Innovative Stopwatch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>⏱ Smart Stopwatch</h1>
+
+    <!-- Theme Toggle -->
+    <button id="themeToggle" class="theme-btn">Toggle Theme</button>
+
+    <!-- Stopwatch Display -->
+    <div id="display" class="display">00:00:00.000</div>
+
+    <!-- Controls -->
+    <div class="buttons">
+        <button id="startBtn">Start</button>
+        <button id="stopBtn">Stop</button>
+        <button id="resetBtn">Reset</button>
+        <button id="lapBtn">Lap</button>
+        <button id="reactionBtn" class="reaction">Reaction Mode</button>
+
+        
+    </div>
+
+    <!-- Lap List -->
+    <h2>Laps</h2>
+    <ul id="lapList"></ul>
+
+    <!-- Lap Analysis -->
+    <div class="analysis">
+        <p><b>Fastest Lap:</b> <span id="fastest">--</span></p>
+        <p><b>Slowest Lap:</b> <span id="slowest">--</span></p>
+        <p><b>Average Lap:</b> <span id="average">--</span></p>
+    </div>
+
+    <!-- Save Session -->
+    <button id="saveSessionBtn" class="save">Save Session</button>
+    <button id="resetsession" class="resertses">Reset Sessions</button>
+    
+
+    <h2>Saved Sessions</h2>
+    <ul id="historyList"></ul>
+    <ul id="session-item
+    "></ul>
+    
+
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
